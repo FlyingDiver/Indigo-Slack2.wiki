@@ -4,7 +4,7 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send mess
 Create a Slack 2 device for each Workspace you want to send messages too.  To do that, you first need to obtain an OAuth Token for that Workspace.
   
 #### Slack Website
-  * Go to [(https://api.slack.com/apps)]
+  * Go to [https://api.slack.com/apps]
   * Click "Create an App".
   * Enter a name for your app (like "Indigo Plugin").
   * Select the Workspace you will be sending messages too.
