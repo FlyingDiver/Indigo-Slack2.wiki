@@ -3,8 +3,8 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send mess
 
 Create a Slack 2 device for each Workspace you want to send messages too.  To do that, you first need to obtain an OAuth Token for that Workspace.
   
-#### Slack App
-  * Go [here](https://api.slack.com/apps)
+#### Slack Website
+  * Go to [(https://api.slack.com/apps)]
   * Click "Create an App".
   * Enter a name for your app (like "Indigo Plugin").
   * Select the Workspace you will be sending messages too.
@@ -17,7 +17,7 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * You will need to authorize the app now.
   * Copy the OAuth Access Token.
 
-  
+You can now create your Workspace devices.  Just enter that OAuth token in the device dialog.
 ### Configure Notifications
   * The plugin will show under Type: Notification Actions under Actions as Slack Notify.
   * Once added to a TRIGGER, SCHEDULE or ACTION GROUPS, click on Edit Action Settings...
