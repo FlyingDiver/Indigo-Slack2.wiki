@@ -12,6 +12,7 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * Click on "OAuth & Permissions" on left sidebar.
   * Add "Send messages as <your app name> Permission Scope.
   * Add "Access information about user’s public channels" Permission Scope.
+  * Add "Upload and modify files as user" Permission Scope.
   * Save.
   * Click on "Install App to Workspace".
   * You will need to authorize the app now.
@@ -24,4 +25,3 @@ You can now create your Workspace devices.  Just enter that OAuth token in the d
   * Once added to a TRIGGER, SCHEDULE or ACTION GROUPS, click on Edit Action Settings...
   * The Channel drop down menu should be auto populated with channels in your team; select one.
   * Enter the message text in the Text field, following the formatting hints listed below the field. Formatting for Indigo and Slack is outlined.
-
