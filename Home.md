@@ -25,3 +25,4 @@ You can now create your Workspace devices.  Just enter that OAuth token in the d
   * Once added to a TRIGGER, SCHEDULE or ACTION GROUPS, click on Edit Action Settings...
   * The Channel drop down menu should be auto populated with channels in your team; select one.
   * Enter the message text in the Text field, following the formatting hints listed below the field. Formatting for Indigo and Slack is outlined.
+  * To upload files, enter the filename(s) in the text field, comma separated.  Tilde expansion and variable/state substitution is enabled for this field.
