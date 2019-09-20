@@ -12,7 +12,17 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * Click on "OAuth & Permissions" on left sidebar.
   * Add "Send messages as <your app name> Permission Scope.
   * Add "Access information about user’s public channels" Permission Scope.
+```
+Access information about user’s public channels
+channels:read 
+Send messages as user
+chat:write:user
+```
   * Add "Upload and modify files as user" Permission Scope.
+```
+Upload and modify files as user
+files:write:user
+```
   * Save.
   * Click on "Install App to Workspace".
   * You will need to authorize the app now.
