@@ -5,20 +5,26 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   
 #### Slack Website
   * Go to https://api.slack.com/apps
-  * Click "Create an App".
+  * Click "Create New App".
   * Enter a name for your app (like "Indigo Plugin").
   * Select the Workspace you will be sending messages too.
   * Click "Create App".
-  * Click on "OAuth & Permissions" on left sidebar.
-  * You need the following User Token Scopes:
+  * Scroll down past the "App Credentials" section to "App-Level Tokens"
+  * Click on "Generate Token and Scopes"
+  * Name this "AppToken". Click "Add Scope" and add "connections.write". Click "Generate".
+  * Save the token (starts with "xapp-" so you can add it to the plugin configuration later.  Click "Done".
+  * Scroll back up the page, then click on "Socket Mode" in the left sidebar.  Click the slider to "Enable Socket Mode".
+  * Click on "OAuth & Permissions" in the left sidebar.
+  * You need the following "Bot Token Scopes":
+`channels:join`
 `channels:read`
 `chat:write`
 `files:write`
-  * Click on "Install App to Workspace".
+  * Top of page, click on "Install App to Workspace".
   * You will need to authorize the app now.
-  * Copy the OAuth Access Token (starts with "xoxp-").
+  * Copy the "Bot User OAuth Access Token" (starts with "xoxb-").
 
-You can now create your Workspace devices.  Just enter that OAuth token in the device dialog.
+You can now create your Workspace devices.  Just enter that App Token and Bot Token in the device configuration dialog.
 
 ### Configure Notifications
   * The plugin will show under Type: Notification Actions.
