@@ -24,7 +24,17 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * You will need to authorize the app now.
   * Copy the "Bot User OAuth Access Token" (starts with "xoxb-").
 
-You can now create your Workspace devices.  Just enter that App Token and Bot Token in the device configuration dialog.
+You can now create your Workspace devices.  Just enter that App Token and Bot Token in the device configuration dialog.  If the plugin is configured correctly, you should see messages in your Indigo log for "Clients Created", "Listener Added", "Socket Connected" and "Conversation List Updated".
+
+#### Slack Workspace Setup
+Your application needs to be added to the channels you want it to be able to post to.  Open your slack client for the Workspace you selected.  If the plugin was successful connecting to Slack, it should appear in the "Apps" list at the bottom of the left sidebar.
+* Select the channel you want the plugin to send messages to.
+* Right click the App name and "Copy name".
+* Paste name into the chat box at the bottom of the window.  You should get a pop-up indicating that the app is "Not in channel".  Hit return (maybe twice).
+* Click the "Invite to Channel" button.
+* Repeat as needed for other channels.
+
+You can now configure Indigo actions to send messages to Slack channels.
 
 ### Configure Notifications
   * The plugin will show under Type: Notification Actions.
