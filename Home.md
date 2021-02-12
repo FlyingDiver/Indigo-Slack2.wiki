@@ -20,6 +20,13 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
 `channels:read`
 `chat:write`
 `files:write`
+  * Click on "Event Subscriptions" in the left sidebar.
+  * Click the slider to "Enable Events".
+  * You need the following "Bot User Events":
+`message.channels`
+`message.im`
+`chat:write`
+`files:write`
   * Top of page, click on "Install App to Workspace".
   * You will need to authorize the app now.
   * Copy the "Bot User OAuth Access Token" (starts with "xoxb-").
