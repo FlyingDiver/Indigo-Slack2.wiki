@@ -28,8 +28,6 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * You need the following "Bot User Events":
 `message.channels`
 `message.im`
-`chat:write`
-`files:write`
   * Click on "Save Changes".
 
 You can now create your Workspace devices.  Just enter that App Token and Bot Token in the device configuration dialog.  If the plugin is configured correctly, you should see messages in your Indigo log for "Clients Created", "Listener Added", "Socket Connected" and "Conversation List Updated".
