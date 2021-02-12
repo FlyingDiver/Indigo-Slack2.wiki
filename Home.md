@@ -27,6 +27,7 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
 `message.im`
 `chat:write`
 `files:write`
+  * Click on "Save Changes".
   * Top of page, click on "Install App to Workspace".
   * You will need to authorize the app now.
   * Copy the "Bot User OAuth Access Token" (starts with "xoxb-").
