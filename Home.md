@@ -7,9 +7,9 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send mess
 * Additional Python packages will need to be installed:
 
 ```
-sudo /usr/bin/pip3 install slack-sdk
-sudo /usr/bin/pip3 install aiohttp
-sudo /usr/bin/pip3 install aiofiles
+sudo pip3 install slack-sdk
+sudo pip3 install aiohttp
+sudo pip3 install aiofiles
 ```  
 
 
