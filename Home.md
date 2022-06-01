@@ -11,4 +11,4 @@ sudo pip3 install aiohttp
 sudo pip3 install aiofiles
 ```  
 
-See [Setup] for instructions
+See [Setup](https://github.com/FlyingDiver/Indigo-Slack2/wiki/Setup) for instructions
