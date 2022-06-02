@@ -4,7 +4,7 @@ This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send to a
 * These instructions are for Indigo 2022.X or later with support for Python3.
 * The Indigo reflector is required.  Go to https://www.indigodomo.com/account/authorizations and create an API key.
 
-Install the plugin.  Put the Reflector API key in the plugin config dialog.  Restart the plugin so it displays the Reflector URL.
+Install the plugin.  Put the Reflector API key in the plugin config dialog.  Restart the plugin so it displays the Reflector URL in the Indigo log.  You will need this later in the setup.  Restart the plugin if you don't see it.
 
 Create a Slack 2 device for each Workspace you want to send messages too.  To do that, you first need to configure the Workspace for the plugin.  Repeat this section for each Workspace you use.
   
@@ -15,21 +15,21 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   * Select your Workspace.
   * Click "Create App".
   * Click on "OAuth & Permissions" in the left sidebar.
-  * You need the following "Bot Token Scopes":
+  * Scroll down to the "Scopes" section, then "Bot Token Scopes".
+  * You need the following "OAuth Scopes":
 `channels:join`
 `channels:read`
 `chat:write`
 `files:write`
-  * Save the Bot User OAuth Token (starts with xoxb-)
-  * Top of page, click on "Install App to Workspace".  Select the appropriate Workspace.
+  * Above the Scopes section, click on "Install App to Workspace".  Select the appropriate Workspace.
+  * Save the Bot User OAuth Token (starts with xoxb-), this will be put into the Indigo device configuration dialog.
   * Click on "Event Subscriptions" in the left sidebar.  Click the slider to "Enable Events".
-
   * You will need to authorize the app now.
   * Copy the "Bot User OAuth Access Token" (starts with "xoxb-").
   * Click on "Event Subscriptions" in the left sidebar.
   * Click the slider to "Enable Events".
-  * Copy the Reflector URL from the Indigo log into the "Request URL" box.  If you have done this correctly, you will get a green "Verified √" mark.
-  * Subscribe to the following "Bot User Events":
+  * Copy the Reflector URL from the Indigo log into the "Request URL" box.  If you have done this correctly, you will get a green "Verified √" mark.  You might need to retry once.
+  * Subscribe to the following "Bot Events":
 `message.channels`
 `message.im`
   * Click on "Save Changes".
@@ -38,8 +38,8 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
 
 #### Slack Workspace Setup
 Your application needs to be added to the channels you want it to be able to post to.  Open your slack client for the Workspace you selected.  If the plugin was successful connecting to Slack, it should appear in the "Apps" list at the bottom of the left sidebar.
-* Select the channel you want the plugin to communicate with.
 * Right click the App name and "Copy name".
+* Select the channel you want the plugin to communicate with.
 * Paste name into the chat box at the bottom of the window.  You should get a pop-up indicating that the app is "Not in channel".  Hit return (maybe twice).
 * Click the "Invite to Channel" button.
 * Repeat as needed for other channels.
