@@ -9,7 +9,7 @@ Install the plugin.  Put the Reflector API key in the plugin config dialog.  Res
 Create a Slack 2 device for each Workspace you want to send messages too.  To do that, you first need to configure the Workspace for the plugin.  Repeat this section for each Workspace you use.
   
 #### Slack Website
-  * Go to https://api.slack.com/apps
+  * Go to https://api.slack.com/apps. You will need to sign into the Workspace you'll use with Indigo.
   * Click "Create New App", from scratch.
   * Enter a name for your app (like "Indigo Plugin").
   * Select the Workspace you will be connecting to.
