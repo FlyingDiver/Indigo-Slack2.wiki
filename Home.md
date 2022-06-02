@@ -10,9 +10,9 @@ Create a Slack 2 device for each Workspace you want to send messages too.  To do
   
 #### Slack Website
   * Go to https://api.slack.com/apps. You will need to sign into the Workspace you'll use with Indigo.
-  * Click "Create New App", from scratch.
+  * Click "Create an App", from scratch.
   * Enter a name for your app (like "Indigo Plugin").
-  * Select the Workspace you will be connecting to.
+  * Select your Workspace.
   * Click "Create App".
   * Click on "OAuth & Permissions" in the left sidebar.
   * You need the following "Bot Token Scopes":
