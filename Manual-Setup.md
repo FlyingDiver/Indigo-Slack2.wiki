@@ -1,8 +1,4 @@
-### Requirements
-This plugin extends [Indigo](http://www.indigodomo.com) allowing it to send to and receive messages from a [Slack](https://slack.com) Workspace.
-
-* These instructions are for Indigo 2022.X or later with support for Python3.
-* The Indigo reflector is required.  Go to https://www.indigodomo.com/account/authorizations and create an API key.
+### Installation
 
 Install the plugin.  Put the Reflector API key in the plugin config dialog.  Restart the plugin so it displays the Reflector URL in the Indigo log.  You will need this later in the setup.  Restart the plugin if you don't see it.
 
